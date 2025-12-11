@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infosys 2.0</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Video Background (Multiple Local Videos will run from bg.js) -->
+  <video id="bgVideo" autoplay muted playsinline></video>
+
+  <!-- Infosys Login Popup -->
+  <div class="login-popup" id="loginPopup">
+    <div class="login-box">
+      <h2>Sign in to Infosys</h2>
+      <form>
+        <div class="input-group">
+          <input type="email" placeholder="Email or ID" required />
+        </div>
+        <div class="input-group">
+          <input type="password" placeholder="Enter your password" required />
+        </div>
+        <button type="submit">Next</button>
+        <p class="forgot"><a href="#">Forgot ID?</a></p>
+      </form>
+      <div class="bottom-text">
+        Not your computer? Use Guest mode to sign in privately.<br />
+        <a href="#">Learn more</a>
+      </div>
+      <span class="close" onclick="closePopup()">×</span>
+    </div>
+  </div>
+
+  <!-- Top Navigation -->
+  <div class="top-bar">
+    <a href="#" onclick="openPopup()">Login</a>
+    <a href="#">Careers</a>
+    <a href="#">Contact</a>
+    <div class="profile"></div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <h1 class="logo">
+      <span class="blue">I</span>
+      <span class="lightblue">n</span>
+      <span class="blue">f</span>
+      <span class="lightblue">o</span>
+      <span class="blue">s</span>
+      <span class="lightblue">y</span>
+      <span class="blue">s</span>
+    </h1>
+
+    <form action="#" method="GET">
+      <div class="search-box">
+        <img src="https://img.icons8.com/ios-glyphs/30/000000/search--v1.png" class="search-icon" alt="search">
+        <input type="text" name="q" placeholder="Search Infosys resources or type a URL" required />
+        <img src="https://img.icons8.com/ios-glyphs/24/000000/microphone.png" class="mic-icon" alt="mic">
+      </div>
+      <div class="buttons">
+        <button type="submit">Search</button>
+        <button type="button" onclick="window.location.href='#'">I'm Feeling Lucky</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-left">
+      <a href="#">About Infosys</a>
+      <a href="#">Services</a>
+      <a href="#">Innovation</a>
+      <a href="#">How We Work</a>
+    </div>
+    <div class="footer-right">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Settings</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="popup.js"></script>
+  <script src="bg.js"></script>
+</body>
+</html>
